@@ -1,0 +1,1 @@
+"""Replik — yerel altyazı düzenleyici."""
